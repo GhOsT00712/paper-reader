@@ -546,6 +546,7 @@ view.addEventListener('click', () => {
   render();
 });
 add.addEventListener('click', () => openEditor());
+byId('about').addEventListener('click', () => byId<HTMLDialogElement>('about-dialog').showModal());
 byId('retry').addEventListener('click', () => void load());
 byId('dismiss-hint').addEventListener('click', () => {
   localStorage.setItem('paper-hint-dismissed', '1');

@@ -172,7 +172,10 @@ input::placeholder { color: var(--muted); }
   .skeleton, .spinner { animation: none; }
 }
 
-.shortcut-hint { margin-top: 32px; color: var(--faint-readable); font-size: 12px; line-height: 16px; }
+.shortcut-hint { display: flex; align-items: center; gap: 12px; margin-top: 32px; color: var(--faint-readable); font-size: 12px; line-height: 16px; }
+#about-dialog p + p { margin-top: 12px; }
+#about-dialog a { color: var(--accent); text-decoration: underline; }
+.shared-library-note { font-size: 13px; line-height: 20px; }
 kbd { display: inline-grid; min-width: 24px; place-items: center; padding: 2px 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; font: 12px/16px var(--mono); }
 .link-input { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; }
 .link-input input:only-child, .link-input:has(#link-type[hidden]) input { grid-column: 1 / -1; }

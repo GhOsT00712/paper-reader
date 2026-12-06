@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#12110F">
+    <meta name="description" content="Save research papers, read and highlight PDFs, and pick up where you left off. Each Paper Reader deployment uses one shared library.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Paper Reader">
+    <meta property="og:description" content="Save research papers, read and highlight PDFs, and pick up where you left off.">
     <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
     <title>Paper Reader</title>
@@ -59,7 +63,7 @@
             <button id="dismiss-hint" class="icon-button" type="button" aria-label="Dismiss hint">×</button>
           </div>
         </section>
-        <footer class="shortcut-hint">Press <kbd>?</kbd> for shortcuts</footer>
+        <footer class="shortcut-hint"><span>Press <kbd>?</kbd> for shortcuts</span> <button id="about" class="secondary" type="button">About</button></footer>
       </main>
     </div>
     <dialog aria-modal="true" id="paper-dialog" aria-labelledby="dialog-title">
@@ -85,6 +89,7 @@
           </details>
         </div>
         <label>Note (optional) <textarea name="note" rows="2" maxlength="1000"></textarea></label>
+        <p class="muted shared-library-note">Anyone with access to this site can see your saved papers and notes.</p>
         <p id="form-status" class="muted" role="status"></p>
         <button id="save" class="primary" type="submit">Save paper</button>
       </form>
@@ -92,6 +97,12 @@
     <dialog aria-modal="true" id="shortcuts" aria-labelledby="shortcut-title">
       <div class="dialog-heading"><h2 id="shortcut-title">Keyboard shortcuts</h2><form method="dialog"><button class="secondary">Close</button></form></div>
       <dl><dt><kbd>N</kbd></dt><dd>Add paper</dd><dt><kbd>/</kbd></dt><dd>Search</dd><dt><kbd>1</kbd> <span aria-hidden="true">/</span> <kbd>2</kbd> <span aria-hidden="true">/</span> <kbd>3</kbd></dt><dd>All / Unread / Read</dd><dt><kbd>?</kbd></dt><dd>Shortcuts</dd></dl>
+    </dialog>
+    <dialog aria-modal="true" id="about-dialog" aria-labelledby="about-title">
+      <div class="dialog-heading"><h2 id="about-title">About Paper Reader</h2><form method="dialog"><button class="secondary">Close</button></form></div>
+      <p>Save research papers, read and highlight supported PDFs, and pick up where you left off.</p>
+      <p>Everyone with access to this site shares the same library. Visitors can view and change saved papers, notes, highlights, and reading progress. Use public paper links and leave sensitive information out.</p>
+      <p><a href="https://github.com/GhOsT00712/paper-reader">View the source and setup instructions on GitHub</a></p>
     </dialog>
     <div id="toasts" role="status" aria-live="polite"></div>
     <script type="module" src="/src/main.ts"></script>

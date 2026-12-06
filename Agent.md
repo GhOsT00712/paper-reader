@@ -4,7 +4,7 @@ Paper Reader is a vanilla TypeScript app with two Vite entry points, Cloudflare 
 
 ## Local workflow
 
-Use Node.js 22.12 or newer. Run these commands from the repository root.
+Use Node.js 22.13 or newer. Run these commands from the repository root.
 
 ```sh
 npm ci

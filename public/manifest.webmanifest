@@ -1,6 +1,7 @@
 {
   "name": "Paper Reader",
   "short_name": "Paper Reader",
+  "description": "Save research papers, read and highlight PDFs, and pick up where you left off.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0d1014",
